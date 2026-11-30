@@ -1920,13 +1920,15 @@
     "publishedAt": "2026-11-29T15:08:50.352Z"
   },
   "746c268c-01e5-4aa7-ac03-74ac5b37d715": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "paul-begley-blood-moon-global-turmoil-economic-reset.md",
-    "draftedAt": "2026-11-30T06:25:11.180Z"
+    "draftedAt": "2026-11-30T06:25:11.180Z",
+    "publishedAt": "2026-11-30T06:26:21.928Z"
   },
   "f85cc0e8-5c65-4c3b-8470-e927a4a00d21": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "zhang-sheng-shu-traditional-fortune-telling-fraud.md",
-    "draftedAt": "2026-11-30T06:25:12.490Z"
+    "draftedAt": "2026-11-30T06:25:12.490Z",
+    "publishedAt": "2026-11-30T06:26:21.928Z"
   }
 }

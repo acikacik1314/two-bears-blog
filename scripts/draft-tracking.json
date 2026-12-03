@@ -1950,8 +1950,9 @@
     "publishedAt": "2026-12-02T10:13:26.229Z"
   },
   "e94ff1b8-5739-4d1e-92cb-f82d251617f3": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "brandon-biggs-2027-earthquake-prophecy.md",
-    "draftedAt": "2026-12-03T14:32:53.512Z"
+    "draftedAt": "2026-12-03T14:32:53.512Z",
+    "publishedAt": "2026-12-03T14:34:34.218Z"
   }
 }

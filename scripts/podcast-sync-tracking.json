@@ -2274,21 +2274,21 @@
     "publishedAt": "2026-12-03T14:34:34.218Z"
   },
   "172aec6c-e04c-4bca-8b8f-761f59ba6d8c": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "du-jin-long-tai-gu-80000-points.md",
     "title": "杜金龍，12月2日的金臨天下，完整版12月3日上架。他重申台股2028年上看8萬點。他用哪個低點算出來",
-    "at": "2026-12-04T08:52:26.943Z",
-    "_runner": "2580-1796374346943"
+    "publishedAt": "2026-12-04T08:54:12.617Z"
   },
   "396b7984-6731-4200-9757-d26334b7d15e": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "jackowski-stock-market-crash-and-bank-limits.md",
     "title": "傑可夫斯基看到股市連鎖下跌，連帳戶裡的錢都可能動不了",
-    "at": "2026-12-04T08:52:28.699Z",
-    "_runner": "2580-1796374348699"
+    "publishedAt": "2026-12-04T08:54:12.617Z"
   },
   "87595523-b2b7-4398-855d-45d18e51b8fa": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "mor-plai-2027-ai-cyber-war-and-disaster.md",
     "title": "摩普萊預言二零二七全球爆發人工智慧網路戰爭與強烈土石流且銀行系統面臨駭客風險",
-    "at": "2026-12-04T08:52:30.574Z",
-    "_runner": "2580-1796374350574"
+    "publishedAt": "2026-12-04T08:54:12.617Z"
   }
 }

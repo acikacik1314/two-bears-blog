@@ -1980,8 +1980,9 @@
     "publishedAt": "2026-12-04T18:46:50.405Z"
   },
   "4f1f2f0e-5478-494e-8401-87257b0912eb": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "biggs-prophecy-2026-12-06.md",
-    "draftedAt": "2026-12-06T02:58:52.025Z"
+    "draftedAt": "2026-12-06T02:58:52.025Z",
+    "publishedAt": "2026-12-06T03:00:15.828Z"
   }
 }

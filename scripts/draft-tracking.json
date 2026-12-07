@@ -1986,8 +1986,9 @@
     "publishedAt": "2026-12-06T03:00:15.828Z"
   },
   "9ba12c8b-3833-43d6-bdbd-861952a8b6d0": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "biggs-prophecy-2026-ai-attacks-natural-disasters.md",
-    "draftedAt": "2026-12-07T14:43:03.230Z"
+    "draftedAt": "2026-12-07T14:43:03.230Z",
+    "publishedAt": "2026-12-07T14:44:45.139Z"
   }
 }

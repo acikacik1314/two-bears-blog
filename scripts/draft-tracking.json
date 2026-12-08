@@ -1992,18 +1992,21 @@
     "publishedAt": "2026-12-07T14:44:45.139Z"
   },
   "c47ed30b-bb23-4ba7-b535-f903cc85943e": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "china-crisis-taiwan-spirituality-predictions.md",
-    "draftedAt": "2026-12-08T17:42:52.484Z"
+    "draftedAt": "2026-12-08T17:42:52.484Z",
+    "publishedAt": "2026-12-08T17:45:10.752Z"
   },
   "ccdf89d6-bce9-445f-9958-e2f82af0f8a4": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "brandon-biggs-2026-prophecy-timeline.md",
-    "draftedAt": "2026-12-08T17:43:01.728Z"
+    "draftedAt": "2026-12-08T17:43:01.728Z",
+    "publishedAt": "2026-12-08T17:45:10.752Z"
   },
   "d319c0d9-7e5f-4945-aa37-9f58ec4b6604": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "brandon-biggs-new-orleans-bomb-threat-prayer.md",
-    "draftedAt": "2026-12-08T17:43:38.931Z"
+    "draftedAt": "2026-12-08T17:43:38.931Z",
+    "publishedAt": "2026-12-08T17:45:10.752Z"
   }
 }

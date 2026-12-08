@@ -2310,21 +2310,21 @@
     "publishedAt": "2026-12-07T14:44:45.139Z"
   },
   "c47ed30b-bb23-4ba7-b535-f903cc85943e": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "china-crisis-taiwan-spirituality-predictions.md",
     "title": "中國經濟危機爆發與台灣局勢及亞洲靈性崛起的預言警告",
-    "at": "2026-12-08T17:42:47.617Z",
-    "_runner": "3005-1796751767617"
+    "publishedAt": "2026-12-08T17:45:10.752Z"
   },
   "ccdf89d6-bce9-445f-9958-e2f82af0f8a4": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "brandon-biggs-2026-prophecy-timeline.md",
     "title": "預言全球金融大衰退與地下古籍神蹟出土及未來經濟崩潰時間表",
-    "at": "2026-12-08T17:42:52.485Z",
-    "_runner": "3005-1796751772485"
+    "publishedAt": "2026-12-08T17:45:10.752Z"
   },
   "d319c0d9-7e5f-4945-aa37-9f58ec4b6604": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "brandon-biggs-new-orleans-bomb-threat-prayer.md",
     "title": "預言祈禱成功瓦解紐奧良與多地恐怖炸彈襲擊異象與禱告內容",
-    "at": "2026-12-08T17:43:01.730Z",
-    "_runner": "3005-1796751781730"
+    "publishedAt": "2026-12-08T17:45:10.752Z"
   }
 }

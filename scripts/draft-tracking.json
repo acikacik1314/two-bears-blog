@@ -2022,8 +2022,9 @@
     "publishedAt": "2026-12-11T01:09:46.982Z"
   },
   "adfaca51-2876-4647-9592-39ae4f4ee954": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "troy-black-2026-prophecies-trump-geopolitics.md",
-    "draftedAt": "2026-12-11T17:41:20.836Z"
+    "draftedAt": "2026-12-11T17:41:20.836Z",
+    "publishedAt": "2026-12-11T17:42:30.930Z"
   }
 }

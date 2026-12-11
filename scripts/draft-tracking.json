@@ -2016,8 +2016,9 @@
     "publishedAt": "2026-12-09T17:41:10.967Z"
   },
   "414708e8-1f0a-422e-8fc9-8e7dbc4c5aab": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "phongsonphan-libra-2027-finance.md",
-    "draftedAt": "2026-12-11T01:08:13.492Z"
+    "draftedAt": "2026-12-11T01:08:13.492Z",
+    "publishedAt": "2026-12-11T01:09:46.982Z"
   }
 }

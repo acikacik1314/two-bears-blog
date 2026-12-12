@@ -2028,8 +2028,9 @@
     "publishedAt": "2026-12-11T17:42:30.930Z"
   },
   "12786dee-1421-483d-ab2e-72f39b6b4bf2": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "brandon-biggs-2027-ocean-warming-ai.md",
-    "draftedAt": "2026-12-12T09:10:55.785Z"
+    "draftedAt": "2026-12-12T09:10:55.785Z",
+    "publishedAt": "2026-12-12T09:11:59.969Z"
   }
 }

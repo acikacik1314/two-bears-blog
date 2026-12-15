@@ -2034,18 +2034,21 @@
     "publishedAt": "2026-12-12T09:11:59.969Z"
   },
   "83820143-1e84-4a3e-8ac5-b13495e535e6": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "brandon-biggs-2027-ai-earthquake.md",
-    "draftedAt": "2026-12-15T04:31:55.194Z"
+    "draftedAt": "2026-12-15T04:31:55.194Z",
+    "publishedAt": "2026-12-15T04:33:32.564Z"
   },
   "35069a8d-c36d-434e-b773-0d8359a3ec95": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "joseph-tittel-2027-predictions.md",
-    "draftedAt": "2026-12-15T04:32:02.524Z"
+    "draftedAt": "2026-12-15T04:32:02.524Z",
+    "publishedAt": "2026-12-15T04:33:32.564Z"
   },
   "bb3bd77e-2299-4f9e-8308-f322eea51b64": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "2027-global-blackout-taiwan-strait-crisis.md",
-    "draftedAt": "2026-12-15T04:32:08.844Z"
+    "draftedAt": "2026-12-15T04:32:08.844Z",
+    "publishedAt": "2026-12-15T04:33:32.564Z"
   }
 }

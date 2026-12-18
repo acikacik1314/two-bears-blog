@@ -2388,9 +2388,9 @@
     "publishedAt": "2026-12-16T22:04:48.214Z"
   },
   "f10683c5-5bf6-4630-9fc8-d1c8736a3759": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "2027-prophecy-ai-hack-mudslide.md",
     "title": "預言二零二七年爛羊年山洪泥流壓垮房屋與人工智慧網路駭客入侵金融系統",
-    "at": "2026-12-18T18:39:25.938Z",
-    "_runner": "2341-1797619165938"
+    "publishedAt": "2026-12-18T18:40:53.174Z"
   }
 }

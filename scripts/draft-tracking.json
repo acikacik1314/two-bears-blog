@@ -2070,8 +2070,9 @@
     "publishedAt": "2026-12-16T22:04:48.214Z"
   },
   "f10683c5-5bf6-4630-9fc8-d1c8736a3759": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "2027-prophecy-ai-hack-mudslide.md",
-    "draftedAt": "2026-12-18T18:39:30.368Z"
+    "draftedAt": "2026-12-18T18:39:30.368Z",
+    "publishedAt": "2026-12-18T18:40:53.174Z"
   }
 }

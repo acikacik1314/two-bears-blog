@@ -2394,9 +2394,9 @@
     "publishedAt": "2026-12-18T18:40:53.174Z"
   },
   "a0e857e8-c9ea-4d7d-9b30-5ebf325d7b8c": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "mor-plai-2027-predictions.md",
     "title": "預言黃金將飆破十萬泰銖與爛羊年山洪泥流襲擊及年輕新領導人崛起",
-    "at": "2026-12-19T09:57:08.554Z",
-    "_runner": "2236-1797674228554"
+    "publishedAt": "2026-12-19T09:58:36.794Z"
   }
 }

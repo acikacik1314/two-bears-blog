@@ -2076,8 +2076,9 @@
     "publishedAt": "2026-12-18T18:40:53.174Z"
   },
   "a0e857e8-c9ea-4d7d-9b30-5ebf325d7b8c": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "mor-plai-2027-predictions.md",
-    "draftedAt": "2026-12-19T09:57:14.588Z"
+    "draftedAt": "2026-12-19T09:57:14.588Z",
+    "publishedAt": "2026-12-19T09:58:36.794Z"
   }
 }

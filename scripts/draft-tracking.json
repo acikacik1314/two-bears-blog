@@ -2106,8 +2106,9 @@
     "publishedAt": "2026-12-21T08:23:59.194Z"
   },
   "cb812521-8b1e-4928-8784-c3fe7e2f4194": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "2027-global-earthquake-food-crisis.md",
-    "draftedAt": "2026-12-21T14:20:33.211Z"
+    "draftedAt": "2026-12-21T14:20:33.211Z",
+    "publishedAt": "2026-12-21T14:21:58.370Z"
   }
 }

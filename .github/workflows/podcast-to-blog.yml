@@ -13,6 +13,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Keep Supabase alive (ping endpoint that SELECTs)
+        run: |
+          curl -fsS -o /dev/null -w "supabase-keepalive HTTP %{http_code}\n" \
+            "https://twobears.vercel.app/api/cruise/deals" || echo "keepalive ping failed, continuing"
+
       - name: Checkout
         uses: actions/checkout@v4
         with:

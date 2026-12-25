@@ -2124,8 +2124,9 @@
     "publishedAt": "2026-12-22T13:33:27.267Z"
   },
   "c7035f74-3159-41c1-9aee-2862f5ad9b28": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "brandon-biggs-2027-march-28-prophecy.md",
-    "draftedAt": "2026-12-25T13:07:28.125Z"
+    "draftedAt": "2026-12-25T13:07:28.125Z",
+    "publishedAt": "2026-12-25T13:08:45.213Z"
   }
 }

@@ -2128,5 +2128,15 @@
     "draftFile": "brandon-biggs-2027-march-28-prophecy.md",
     "draftedAt": "2026-12-25T13:07:28.125Z",
     "publishedAt": "2026-12-25T13:08:45.213Z"
+  },
+  "ae570f03-adad-44d5-9a71-badd4f14abf6": {
+    "status": "drafted",
+    "draftFile": "2026-nye-four-dangers-warning.md",
+    "draftedAt": "2026-12-25T19:34:39.945Z"
+  },
+  "34f9c9a2-db11-47a8-a2bf-ff08887d7b62": {
+    "status": "drafted",
+    "draftFile": "craig-hamilton-parker-2026-winter-flu-and-cyber-attacks.md",
+    "draftedAt": "2026-12-25T19:34:40.973Z"
   }
 }

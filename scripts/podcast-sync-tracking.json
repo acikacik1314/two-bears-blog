@@ -2459,9 +2459,9 @@
     "publishedAt": "2026-12-26T12:31:50.056Z"
   },
   "08c8583d-97ef-4673-ae34-0a7acdf704ca": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "jessica-adams-2027-astrology-tarot-predictions.md",
     "title": "Jessica Adams 她在特別集把二零二七年拆成十二個星座來講，最後還留一段談新聞頭條",
-    "at": "2026-12-26T18:38:53.854Z",
-    "_runner": "2995-1798310333854"
+    "publishedAt": "2026-12-26T18:40:31.588Z"
   }
 }

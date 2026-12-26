@@ -2142,8 +2142,9 @@
     "publishedAt": "2026-12-25T19:35:46.314Z"
   },
   "2d89749d-da6c-4e39-ba27-fa46993c26b4": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "jackowski-reincarnation-karma-small-actions.md",
-    "draftedAt": "2026-12-26T12:29:48.535Z"
+    "draftedAt": "2026-12-26T12:29:48.535Z",
+    "publishedAt": "2026-12-26T12:31:50.056Z"
   }
 }

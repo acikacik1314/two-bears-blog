@@ -2453,9 +2453,9 @@
     "publishedAt": "2026-12-25T19:35:46.314Z"
   },
   "2d89749d-da6c-4e39-ba27-fa46993c26b4": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "jackowski-reincarnation-karma-small-actions.md",
     "title": "克日什托夫·雅克沃斯基你下輩子還值得當人嗎，他說決定你的不是大事而是小事",
-    "at": "2026-12-26T12:29:47.107Z",
-    "_runner": "2462-1798288187107"
+    "publishedAt": "2026-12-26T12:31:50.056Z"
   }
 }

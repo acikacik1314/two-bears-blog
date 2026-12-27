@@ -2154,8 +2154,9 @@
     "publishedAt": "2026-12-26T18:40:31.588Z"
   },
   "30429b5a-1904-4775-86b4-940cd3696c71": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "jonathan-cahn-2027-spiritual-warfare.md",
-    "draftedAt": "2026-12-27T18:43:10.251Z"
+    "draftedAt": "2026-12-27T18:43:10.251Z",
+    "publishedAt": "2026-12-27T18:44:15.755Z"
   }
 }

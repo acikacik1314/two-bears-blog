@@ -2166,8 +2166,9 @@
     "publishedAt": "2026-12-29T23:09:12.716Z"
   },
   "22402aa2-ccf4-4956-bf47-7cfc1e7c51dc": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "white-house-vortex-2027-prophecies.md",
-    "draftedAt": "2026-12-31T11:57:04.094Z"
+    "draftedAt": "2026-12-31T11:57:04.094Z",
+    "publishedAt": "2026-12-31T11:58:38.736Z"
   }
 }

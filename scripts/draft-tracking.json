@@ -2172,8 +2172,9 @@
     "publishedAt": "2026-12-31T11:58:38.736Z"
   },
   "e662ead5-4204-4317-a18a-62d5ecaf2f86": {
-    "status": "drafted",
+    "status": "published",
     "draftFile": "nostradamus-2027-predictions.md",
-    "draftedAt": "2027-01-01T01:13:01.619Z"
+    "draftedAt": "2027-01-01T01:13:01.619Z",
+    "publishedAt": "2027-01-01T01:14:06.633Z"
   }
 }

@@ -2483,9 +2483,9 @@
     "publishedAt": "2026-12-31T11:58:38.736Z"
   },
   "e662ead5-4204-4317-a18a-62d5ecaf2f86": {
-    "status": "sourced",
+    "status": "published",
+    "draftFile": "nostradamus-2027-predictions.md",
     "title": "我說報紙拿諾斯特拉達姆斯對二零二七年，很多地方根本對不起來",
-    "at": "2027-01-01T01:12:59.778Z",
-    "_runner": "2436-1798765979778"
+    "publishedAt": "2027-01-01T01:14:06.633Z"
   }
 }

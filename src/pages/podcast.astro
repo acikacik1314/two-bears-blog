@@ -185,6 +185,7 @@ for (const post of allBlogs) {
   }
 
   let allEpisodes: any[] = [];
+  const PRELOAD_PLAYERS = 3;
 
   function renderList(filter: string) {
     const list = document.getElementById('pod-list')!;
@@ -226,11 +227,18 @@ for (const post of allBlogs) {
           </div>
         </div>
         <div class="pod-card-player">
-          ${ep.spotifyEmbedUrl ? `
+          ${ep.spotifyEmbedUrl ? (ep._idx < PRELOAD_PLAYERS ? `
           <div class="pod-player-sticky">
             <iframe src="${ep.spotifyEmbedUrl}" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border-radius:8px;border:none;display:block"></iframe>
           </div>
           ` : `
+          <div class="pod-player-sticky">
+            <button class="pod-player-load" data-embed="${ep.spotifyEmbedUrl}" aria-label="載入播放器">
+              <span class="pod-player-load-icon" aria-hidden="true">▶</span>
+              <span>點此載入播放器</span>
+            </button>
+          </div>
+          `) : `
           <a href="${ep.appleUrl}" target="_blank" rel="noopener" class="pod-apple-link">前往收聽</a>
           `}
           ${ep.description ? `
@@ -246,6 +254,14 @@ for (const post of allBlogs) {
           <div class="pod-transcript">${ep.description}</div>` : ''}
         </div>
       `;
+
+      card.querySelector('.pod-player-load')?.addEventListener('click', (e) => {
+        const btn = e.currentTarget as HTMLButtonElement;
+        const embedUrl = btn.dataset.embed || '';
+        const wrap = btn.parentElement!;
+        if (!embedUrl) return;
+        wrap.innerHTML = `<iframe src="${embedUrl}" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" style="border-radius:8px;border:none;display:block"></iframe>`;
+      });
 
       if (ep.description) {
         card.querySelector('.pod-transcript-btn')?.addEventListener('click', (e) => {
@@ -571,6 +587,38 @@ for (const post of allBlogs) {
     background: #1a1a1a;
     border-radius: 8px;
     margin-bottom: .6em;
+  }
+  .pod-player-load {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .8em;
+    background: linear-gradient(135deg, rgba(29,185,84,.1) 0%, rgba(124,58,237,.1) 100%);
+    border: 1px solid rgba(29,185,84,.3);
+    border-radius: 8px;
+    color: #d4d4d4;
+    font-size: .88em;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background .18s, border-color .18s, color .18s;
+  }
+  .pod-player-load:hover {
+    background: linear-gradient(135deg, rgba(29,185,84,.22) 0%, rgba(124,58,237,.22) 100%);
+    border-color: rgba(29,185,84,.6);
+    color: #fff;
+  }
+  .pod-player-load-icon {
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    background: #1DB954;
+    color: #000;
+    display: flex; align-items: center; justify-content: center;
+    font-size: .95em;
+    padding-left: 3px;
+    flex-shrink: 0;
   }
   .pod-apple-link {
     display: flex; align-items: center; justify-content: center;
